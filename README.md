@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**gitamoo/gitamoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Rita, and I am currently learning about cloud computing, AI tools, and data analytics.
 
-Here are some ideas to get you started:
+I am interested in understanding how cloud platforms and artificial intelligence can be used to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Learning
+- Cloud computing
+- AWS and Azure
+- Python for data analysis
+- AI-assisted development using Claude Code
+
+### 🔎 Interests
+- Artificial Intelligence
+- Data Analytics
+- Cloud Infrastructure
+- AI applications in healthcare and public services
+
+### 🎯 Goals
+- Build practical projects with real datasets
+- Learn how machine learning models are developed
+- Collaborate on open-source AI projects
+
+### 📫 How to reach me
+- LinkedIn: https://www.linkedin.com/in/rita-gitamo/
